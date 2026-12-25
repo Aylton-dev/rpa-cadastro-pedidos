@@ -1,0 +1,37 @@
+# Ambiente e dependências Python
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs, prints e saídas geradas pelo RPA
+logs/*
+!logs/.gitkeep
+screenshots/*
+!screenshots/.gitkeep
+data/relatorio_final*.xlsx
+relatorio_erros.xlsx
+
+# Arquivos temporários do Excel / Office (evita conflito de lock)
+~$*.xlsx
+~$*.xls
+
+# Editores e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Perfis temporários / cache do navegador (se usar user-data-dir)
+chrome-profile/
+.chrome_profile/
